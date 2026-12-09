@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<!-- InstanceBegin template="Templates/RentAPet.dwt" codeOutsideHTMLIsLocked="false" -->
+
+<head>
+	<meta charset="UTF-8">
+	<link rel="stylesheet" href="mystyles.css" />
+	<link rel="stylesheet" href="print.css" media="print" />
+	<!-- InstanceBeginEditable name="doctitle" -->
+	<title>Rent-a-Pet - Home Page</title>
+	<!-- InstanceEndEditable -->
+
+	<script type="text/javascript" src="myscripts.js"></script>
+
+	<!-- InstanceBeginEditable name="head" -->
+	<!-- InstanceEndEditable -->
+</head>
+
+<body onload="preloadImages()">
+	<header>
+		<a href="Home.html" onMouseOver="document.logo.src=logo2.src;" onMouseOut="document.logo.src=logo1.src;">
+			<img src="Images/logo1.png" width="100" height="123" name="logo" id="logo" alt="Rent A Pet logo" />
+		</a>
+		<img src="Images/rentapet_banner.jpg" width="480" height="128" id="banner" alt="Rent A Pet banner" />
+
+		<nav>
+			<ul>
+				<li><a href="Home.html">Home</a></li>
+				<li><a href="AboutUs.html">About Us</a></li>
+				<li><a href="Tributes.html">Tributes</a></li>
+				<li><a href="Survey.html">Survey</a></li>
+				<li><a href="Links.html">Favorites</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<section>
+		<!-- InstanceBeginEditable name="PageContent" -->
+		<article>
+			<h1>Welcome to Rent A Pet!</h1>
+			<p>If you love to interact with pets like we do, you should enjoy looking around this site. Take a look at
+				our Pet Profiles and take the opportunity to complete our survey.</p>
+
+			<h2>Pet Profiles</h2>
+			<p class="instructions">Move your mouse over a thumbnail to view a larger image.</p>
+
+			<div id="thumbs">
+				<img src="Images/thumbnails/image1sm.jpg" width="100" height="150" alt="Dog doing Trick"
+					onmouseover="swapImage(0);" />
+				<img src="Images/thumbnails/image2sm.jpg" width="100" height="150" alt="Two hunting Dogs"
+					onmouseover="swapImage(1);" />
+				<img src="Images/thumbnails/image3sm.jpg" width="100" height="150" alt="Dog and two kids"
+					onmouseover="swapImage(2);" />
+				<img src="Images/thumbnails/image4sm.jpg" width="100" height="150" alt="Woman and Dog"
+					onmouseover="swapImage(3);" />
+			</div>
+
+			<div id="image">
+				<img id="theImage" src="Images/fullsize/image1lg.jpg" width="267" height="400" alt="Dog doing trick" />
+				<h3 id="bottomText">Dog Performing a Trick</h3>
+			</div>
+
+			<h2>Customer Tribute</h2>
+			<div id="minitribute">
+				<img src="Images/BassetHoundSM.jpg" width="150" height="149" alt="Small Basset Hound" class="right" />
+				<p>My name is Bessie Anderson and I currently live in a retirement community that has a prohibition on
+					pets. I really wanted to have a small dog that I could take out for walks, but I thought it was not
+					possible. Then I heard about Rent A Pet and I was excited to give it a try. <a href="Tributes.html#Bessie">more
+						&gt;&gt;</a></p>
+			</div>
+		</article>
+		<!-- InstanceEndEditable -->
+	</section>
+
+	<footer>
+		<p><a href="mailto:10977027@uvu.edu">Webmaster</a></p>
+		<p>This web site has been created solely for educational purposes.</p>
+	</footer>
+</body>
+
+<!-- InstanceEnd -->
+
+</html>
